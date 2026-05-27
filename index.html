@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Janata Chitralaya | Costume Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home">Janata Chitralaya</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#categories">Categories</a>
+        <a href="#featured">Featured</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero-section">
+        <div class="hero-content">
+          <p class="eyebrow">Costumes for events, schools, festivals, and stage shows</p>
+          <h1>Find the right costume for every celebration.</h1>
+          <p>
+            Janata Chitralaya offers traditional, mythological, fancy dress, and
+            performance costumes for families, schools, and local event groups.
+          </p>
+          <a class="primary-link" href="#featured">View featured costumes</a>
+        </div>
+      </section>
+
+      <section id="about" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>A local costume store preparing for online growth</h2>
+        </div>
+        <p>
+          This demo website presents a simple online starting point for Janata
+          Chitralaya. It keeps the first version focused on browsing costume
+          types, viewing featured items, and collecting contact interest.
+        </p>
+      </section>
+
+      <section id="categories" class="content-section muted-section">
+        <div class="section-heading">
+          <p class="eyebrow">Categories</p>
+          <h2>Costume categories</h2>
+        </div>
+        <div class="category-grid" aria-label="Costume categories">
+          <article>
+            <h3>Traditional costumes</h3>
+            <p>Regional outfits for cultural programs and celebrations.</p>
+          </article>
+          <article>
+            <h3>Mythological costumes</h3>
+            <p>Characters inspired by epics, plays, and devotional events.</p>
+          </article>
+          <article>
+            <h3>School annual day costumes</h3>
+            <p>Easy-to-coordinate options for school performances.</p>
+          </article>
+          <article>
+            <h3>Fancy dress costumes</h3>
+            <p>Fun costume ideas for competitions and themed parties.</p>
+          </article>
+          <article>
+            <h3>Festival costumes</h3>
+            <p>Bright outfits suited for seasonal and community festivals.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="featured" class="content-section">
+        <div class="section-heading">
+          <p class="eyebrow">Featured</p>
+          <h2>Featured costumes</h2>
+        </div>
+
+        <div class="filter-row" aria-label="Filter featured costumes">
+          <button class="filter-button active" type="button" data-category="all">All</button>
+          <button class="filter-button" type="button" data-category="Traditional">Traditional</button>
+          <button class="filter-button" type="button" data-category="Mythological">Mythological</button>
+          <button class="filter-button" type="button" data-category="School">School</button>
+          <button class="filter-button" type="button" data-category="Fancy Dress">Fancy Dress</button>
+          <button class="filter-button" type="button" data-category="Festival">Festival</button>
+        </div>
+
+        <div id="costume-list" class="costume-grid" aria-live="polite"></div>
+      </section>
+
+      <section id="future-ai" class="content-section muted-section">
+        <div class="section-heading">
+          <p class="eyebrow">Coming later</p>
+          <h2>Future AI features</h2>
+        </div>
+        <div class="ai-feature-grid">
+          <article>
+            <h3>Costume recommendations</h3>
+            <p>Suggest costumes based on event type, age group, and budget.</p>
+          </article>
+          <article>
+            <h3>Image-based costume search</h3>
+            <p>Find similar costumes from uploaded reference photos.</p>
+          </article>
+          <article>
+            <h3>Chatbot support</h3>
+            <p>Answer common questions about availability, sizing, and pricing.</p>
+          </article>
+          <article>
+            <h3>Booking assistance</h3>
+            <p>Help customers reserve costumes for specific event dates.</p>
+          </article>
+        </div>
+        <button id="ai-button" class="secondary-button" type="button">
+          AI Recommendation Coming Soon
+        </button>
+        <p id="ai-message" class="status-message" role="status"></p>
+      </section>
+
+      <section id="contact" class="content-section contact-section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Ask about costume availability</h2>
+        </div>
+        <address>
+          <p><strong>Janata Chitralaya</strong></p>
+          <p>Main Market Road, Demo City</p>
+          <p>Email: hello@janatachitralaya.example</p>
+          <p>Phone: +91 90000 00000</p>
+        </address>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 Janata Chitralaya. Demo project for review testing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
