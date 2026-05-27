@@ -75,15 +75,16 @@
         <div class="section-heading">
           <p class="eyebrow">Featured</p>
           <h2>Featured costumes</h2>
+          <p id="result-count" class="section-note"></p>
         </div>
 
         <div class="filter-row" aria-label="Filter featured costumes">
-          <button class="filter-button active" type="button" data-category="all">All</button>
-          <button class="filter-button" type="button" data-category="Traditional">Traditional</button>
-          <button class="filter-button" type="button" data-category="Mythological">Mythological</button>
-          <button class="filter-button" type="button" data-category="School">School</button>
-          <button class="filter-button" type="button" data-category="Fancy Dress">Fancy Dress</button>
-          <button class="filter-button" type="button" data-category="Festival">Festival</button>
+          <button class="filter-button active" type="button" data-category="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-category="Traditional" aria-pressed="false">Traditional</button>
+          <button class="filter-button" type="button" data-category="Mythological" aria-pressed="false">Mythological</button>
+          <button class="filter-button" type="button" data-category="School" aria-pressed="false">School</button>
+          <button class="filter-button" type="button" data-category="Fancy Dress" aria-pressed="false">Fancy Dress</button>
+          <button class="filter-button" type="button" data-category="Festival" aria-pressed="false">Festival</button>
         </div>
 
         <div id="costume-list" class="costume-grid" aria-live="polite"></div>

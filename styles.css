@@ -152,6 +152,11 @@ a {
   line-height: 1.2;
 }
 
+.section-note {
+  margin: 10px 0 0;
+  color: var(--color-muted);
+}
+
 .content-section > p {
   max-width: 780px;
   margin: 0;
@@ -205,6 +210,13 @@ a {
 .filter-button.active {
   color: #ffffff;
   background: var(--color-accent);
+}
+
+.filter-button:focus-visible,
+.primary-link:focus-visible,
+.secondary-button:focus-visible {
+  outline: 3px solid rgba(29, 107, 104, 0.35);
+  outline-offset: 3px;
 }
 
 .costume-card {

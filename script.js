@@ -29,9 +29,16 @@ const costumes = [
     price: "From Rs. 600",
     description: "Colorful festive wear for garba nights and cultural gatherings.",
   },
+  {
+    name: "Rajasthani Folk Costume",
+    category: "Traditional",
+    price: "From Rs. 550",
+    description: "Detailed folk costume suitable for stage programs and cultural days.",
+  },
 ];
 
 const costumeList = document.querySelector("#costume-list");
+const resultCount = document.querySelector("#result-count");
 const filterButtons = document.querySelectorAll(".filter-button");
 const aiButton = document.querySelector("#ai-button");
 const aiMessage = document.querySelector("#ai-message");
@@ -56,12 +63,20 @@ function renderCostumes(selectedCategory = "all") {
       `
     )
     .join("");
+
+  resultCount.textContent = `Showing ${filteredCostumes.length} costume${
+    filteredCostumes.length === 1 ? "" : "s"
+  }`;
 }
 
 filterButtons.forEach((button) => {
   button.addEventListener("click", () => {
-    filterButtons.forEach((item) => item.classList.remove("active"));
+    filterButtons.forEach((item) => {
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed", "false");
+    });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
     renderCostumes(button.dataset.category);
   });
 });
