@@ -13,6 +13,7 @@ No build step, package installation, or server is required.
 - Landing page with header, hero, about, categories, featured costumes, future AI features, contact, and footer sections
 - Featured costumes rendered from a JavaScript array
 - Category filter for featured costumes
+- Visible result count that updates when filters change
 - Placeholder button for future AI recommendations
 - Plain HTML, CSS, and JavaScript
 
